@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: white;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 500px;
+    background: #312e81;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.display {
+    background: #1e1b4b;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    min-height: 120px;
+    text-align: right;
+}
+
+#angle-mode {
+    color: #c4b5fd;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+#expression {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #cbd5e1;
+    font-size: 20px;
+    text-align: right;
+}
+
+#result {
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 16px 8px;
+    background: #4338ca;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #6366f1;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+button[data-key="="] {
+    background: #16a34a;
+}
+
+button[data-key="AC"] {
+    background: #dc2626;
+}
+
+button[data-key="DEL"] {
+    background: #d97706;
+}
+
+.history {
+    display: none;
+}
+
+.doc-btn {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    background: #0284c7;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .calculator {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    .buttons {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 7px;
+    }
+
+    button {
+        padding: 13px 5px;
+        font-size: 14px;
+    }
+}
+
+

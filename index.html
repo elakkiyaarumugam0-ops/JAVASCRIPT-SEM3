@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <h1>Advanced Scientific Calculator</h1>
+    
+    <div class="display">
+      <div id="angle-mode">DEG</div>
+      <input type="text" id="expression" placeholder="0" readonly>
+      <div id="result">0</div>
+    </div>
+    <div class="buttons">
+      <button data-key="AC">AC</button>
+      <button data-key="DEL">DEL</button>
+      <button data-key="(">(</button>
+      <button data-key=")">)</button>
+      <button data-key="DEG">DEG/RAD</button>
+      <button data-key="sin(">sin</button>
+      <button data-key="cos(">cos</button>
+      <button data-key="tan(">tan</button>
+      <button data-key="log(">log</button>
+      <button data-key="ln(">ln</button>
+      <button data-key="sqrt(">√</button>
+      <button data-key="^">xʸ</button>
+      <button data-key="!">n!</button>
+      <button data-key="π">π</button>
+      <button data-key="e">e</button>
+      <button data-key="7">7</button>
+      <button data-key="8">8</button>
+      <button data-key="9">9</button>
+      <button data-key="/">÷</button>
+      <button data-key="M+">M+</button>
+      <button data-key="4">4</button>
+      <button data-key="5">5</button>
+      <button data-key="6">6</button>
+      <button data-key="*">×</button>
+      <button data-key="MR">MR</button>
+      <button data-key="1">1</button>
+      <button data-key="2">2</button>
+      <button data-key="3">3</button>
+      <button data-key="-">−</button>
+      <button data-key="M-">M-</button>
+      <button data-key="0">0</button>
+      <button data-key=".">.</button>
+      <button data-key="%">%</button>
+      <button data-key="+">+</button>
+      <button data-key="=">=</button>
+      <button data-key="ANS">ANS</button>
+      <button data-key="MC">MC</button>
+      <button data-key="SECOND">2nd</button>
+    </div>
+    <div class="history">
+      <button id="clear-history">Clear History</button>
+      <ul id="history-list"></ul>
+    </div>
+    </div>
+  </div>
+    <script src="app.js"></script>
+    <a href="./documentation.pdf" target="_blank" class="doc-btn">View Documentation</a>
+</body>
+</html>
